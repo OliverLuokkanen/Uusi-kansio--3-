@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yhteystiedot | ONS Maalaus</title>
+  <meta name="description" content="Ota yhteyttä ja pyydä tarjous maalaustöistä." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo"></span><span>ONS Maalaus</span></a>
+      <nav class="navlinks" data-navlinks>
+        <a data-nav href="index.html">Etusivu</a>
+        <a data-nav href="palvelut.html">Palvelut</a>
+        <a data-nav href="referenssit.html">Referenssit</a>
+        <a data-nav href="yhteystiedot.html">Yhteystiedot</a>
+      </nav>
+      <button class="btn secondary menuBtn" data-menu aria-label="Avaa valikko">Valikko</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container split">
+      <div class="card feature">
+        <h1 style="font-size:38px;margin:0 0 10px">Yhteystiedot</h1>
+        <p class="lead">Laita viesti tai soita. Tarjous ja arvio ovat maksuttomia.</p>
+
+        <div class="notice">
+          <strong>Puhelin:</strong> +358 XX XXX XXXX<br/>
+          <strong>Sähköposti:</strong> nimi@esimerkki.fi<br/>
+          <strong>Toiminta-alue:</strong> (esim. Helsinki–Espoo–Vantaa)  
+        </div>
+
+        <p class="small" style="margin-top:12px">
+          Voit myös lähettää kuvat ja neliöt sähköpostilla — saadaan nopeampi arvio.
+        </p>
+
+        <div class="pills" style="margin-top:14px">
+          <a href="palvelut.html">Palvelut</a>
+          <a href="referenssit.html">Referenssit</a>
+        </div>
+      </div>
+
+      <div class="card form">
+        <h2 style="margin:0 0 6px">Lähetä viesti</h2>
+        <p class="small">Staattinen sivu ei lähetä sähköpostia itsestään — tämä ohjaa “Kiitos”-sivulle.</p>
+
+        <form action="kiitos.html" method="get">
+          <label for="name">Nimi</label>
+          <input id="name" name="name" required />
+
+          <label for="email">Sähköposti</label>
+          <input id="email" type="email" name="email" required />
+
+          <label for="phone">Puhelin (valinnainen)</label>
+          <input id="phone" name="phone" />
+
+          <label for="msg">Viesti</label>
+          <textarea id="msg" name="msg" placeholder="Kohde, neliöt, sijainti, aikataulu..."></textarea>
+
+          <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn" type="submit">Lähetä</button>
+            <a class="btn secondary" href="index.html">Takaisin etusivulle</a>
+          </div>
+        </form>
+
+        <p class="small" style="margin-top:12px">
+          Jos haluat oikeasti toimivan lomakkeen: helppo vaihtoehto on esim. Formspree / Netlify Forms (ilmaisia tasoja).
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerGrid">
+      <div class="brand"><span class="logo"></span><span>ONS Maalaus</span></div>
+      <div class="pills">
+        <a href="index.html">Etusivu</a>
+        <a href="palvelut.html">Palvelut</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

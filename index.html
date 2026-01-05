@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oliver • Niilo • Samuel | Maalauspalvelut</title>
+  <meta name="description" content="Luotettavaa sisä- ja ulkomaalausta, tasoitusta ja pintaremontteja. Pyydä ilmainen arvio!" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true"></span>
+        <span>ONS Maalaus</span>
+      </a>
+
+      <nav class="navlinks" data-navlinks>
+        <a data-nav href="index.html">Etusivu</a>
+        <a data-nav href="palvelut.html">Palvelut</a>
+        <a data-nav href="referenssit.html">Referenssit</a>
+        <a data-nav href="yhteystiedot.html">Yhteystiedot</a>
+      </nav>
+
+      <button class="btn secondary menuBtn" data-menu aria-label="Avaa valikko">Valikko</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container heroGrid">
+        <div class="card heroMain">
+          <span class="badge">🎨 Sisä- & ulkomaalaus • Nopeat aikataulut</span>
+          <h1>Siisti lopputulos, järkevä hinta, selkeä sopimus.</h1>
+          <p class="lead">
+            Oliver, Niilo ja Samuel tekevät maalaustyöt huolellisesti: suojaus, pohjat, maalaukset ja viimeistely.
+            Saat kirjallisen tarjouksen ja pysyt kartalla koko projektin ajan.
+          </p>
+          <div class="heroActions">
+            <a class="btn" href="yhteystiedot.html">Pyydä ilmainen arvio →</a>
+            <a class="btn secondary" href="palvelut.html">Katso palvelut</a>
+          </div>
+        </div>
+
+        <aside class="card heroSide">
+          <div class="kpiRow">
+            <div class="kpi">
+              <div class="num">1–3 pv</div>
+              <div class="lbl">Tyypillinen huone / pienkohde</div>
+            </div>
+            <div class="kpi">
+              <div class="num">0 €</div>
+              <div class="lbl">Arvio & tarjous</div>
+            </div>
+          </div>
+
+          <div class="sideList">
+            <strong>Tyypillisiä kohteita</strong>
+            <ul>
+              <li>Asunnot, omakotitalot, rivitalot</li>
+              <li>Portaat, ovet, listat</li>
+              <li>Julkisivut, aidat, terassit</li>
+              <li>Toimistot ja liiketilat</li>
+            </ul>
+          </div>
+
+          <div class="notice">
+            <strong>Vinkki:</strong> Lähetä kuvat + neliöt, niin saadaan nopea hinta-arvio.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Miksi ONS Maalaus?</h2>
+        <p>Meillä homma on yksinkertainen: sovitaan, suojataan, tehdään huolellisesti ja siivotaan lopuksi.</p>
+
+        <div class="grid3">
+          <div class="card feature">
+            <div class="icon">🛡️</div>
+            <h3>Suojaus ja siisteys</h3>
+            <p>Suojaukset tehdään kunnolla ja jäljet siivotaan. Kotisi pysyy siistinä.</p>
+          </div>
+          <div class="card feature">
+            <div class="icon">📏</div>
+            <h3>Selkeä tarjous</h3>
+            <p>Saat kirjallisen tarjouksen: mitä tehdään, millä maalilla ja milloin valmistuu.</p>
+          </div>
+          <div class="card feature">
+            <div class="icon">✅</div>
+            <h3>Huolellinen viimeistely</h3>
+            <p>Pohjat kuntoon, tasoitukset siistiksi ja rajaukset tarkasti.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="card feature">
+          <h3>Palvelut pähkinänkuoressa</h3>
+          <p>
+            Sisämaalaukset, ulkomaalaukset, tasoitus ja pintaremontit. Tarvittaessa myös sävytysapua ja materiaalit.
+          </p>
+          <div class="pills" style="margin-top:12px">
+            <a href="palvelut.html">Sisämaalaukset</a>
+            <a href="palvelut.html#ulko">Ulkomaalaukset</a>
+            <a href="palvelut.html#tasoitus">Tasoitus</a>
+            <a href="palvelut.html#pienet">Pienet pintaremontit</a>
+          </div>
+        </div>
+
+        <div class="card form">
+          <h3>Pyydä nopea arvio</h3>
+          <p class="small">Täytä tiedot — palaamme yleensä nopeasti (sähköposti/puhelin).</p>
+
+          <form action="kiitos.html" method="get">
+            <div class="formRow">
+              <div>
+                <label for="name">Nimi</label>
+                <input id="name" name="name" placeholder="Etunimi Sukunimi" required />
+              </div>
+              <div>
+                <label for="phone">Puhelin</label>
+                <input id="phone" name="phone" placeholder="+358..." />
+              </div>
+            </div>
+
+            <label for="email">Sähköposti</label>
+            <input id="email" type="email" name="email" placeholder="sinä@esimerkki.fi" required />
+
+            <label for="type">Työ</label>
+            <select id="type" name="type">
+              <option>Sisämaalaus</option>
+              <option>Ulkomaalaus</option>
+              <option>Tasoitus</option>
+              <option>Pienet pintaremontit</option>
+              <option>Muu</option>
+            </select>
+
+            <label for="msg">Kuvaus</label>
+            <textarea id="msg" name="msg" placeholder="Kohde, neliöt, sijainti, aikataulu, kuvat jne."></textarea>
+
+            <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn" type="submit">Lähetä pyyntö</button>
+              <a class="btn secondary" href="yhteystiedot.html">Kaikki yhteystiedot</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerGrid">
+      <div>
+        <div class="brand"><span class="logo" aria-hidden="true"></span><span>ONS Maalaus</span></div>
+        <p class="small">Oliver • Niilo • Samuel — maalaustyöt ja pintaremontit. Ilmainen arvio.</p>
+      </div>
+      <div>
+        <div class="pills">
+          <a href="palvelut.html">Palvelut</a>
+          <a href="referenssit.html">Referenssit</a>
+          <a href="yhteystiedot.html">Yhteystiedot</a>
+        </div>
+        <p class="small" style="margin-top:10px">© <span id="year"></span> ONS Maalaus</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/script.js"></script>
+</body>
+</html>
